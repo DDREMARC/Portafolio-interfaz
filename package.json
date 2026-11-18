@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-landing",
+  "version": "1.0.0",
+  "description": "Landing de DREMARC: sitio estático + formulario de contacto (Node.js, Express y MySQL)",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.24.6"
+  }
+}
