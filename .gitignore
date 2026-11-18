@@ -1,10 +1,8 @@
 # Secretos y datos privados (no subir a GitHub)
 config.php
-mensajes/*
-mensajes/*.log
-mensajes/*.json
-!mensajes/.htaccess
-!mensajes/index.html
+legacy-php/mensajes/*
+!legacy-php/mensajes/.htaccess
+!legacy-php/mensajes/index.html
 
 # Copias de seguridad y temporales
 *.pre-*

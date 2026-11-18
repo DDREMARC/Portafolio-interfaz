@@ -338,7 +338,7 @@
     const local = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
     if (local && new URLSearchParams(location.search).has('data')) {
       const s = document.createElement('script');
-      s.src = './landing-dev.js';
+      s.src = './js/landing-dev.js';
       s.onload = () => {
         if (typeof window.LANDING_DEV === 'function') {
           window.LANDING_DEV((galeria, testimonios, minimo) => {
